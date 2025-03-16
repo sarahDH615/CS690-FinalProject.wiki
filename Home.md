@@ -24,7 +24,20 @@ At the end of the day, Mia reflects on the skills she practiced. Between scribbl
 
 # Business requirement
 
+Create a software to keep track of progress with desired skills to learn.
+
 # Use cases
+
+1.  Keep track of desired skills
+2.  See progress in each skill
+    a) See tasks still left to do
+    b) See what has been done so far
+3.  Add new skills
+4.  Add milestones and goals for each skill
+5.  Add/delete skills, milestones, and goals
+6.  Add notes related to each skill
+
+
 
 
 # Constraints
