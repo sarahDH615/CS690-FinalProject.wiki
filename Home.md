@@ -24,7 +24,7 @@ At the end of the day, Mia reflects on the skills she practiced. Between scribbl
 
 # Business requirement
 
-Create a software to keep track of progress with desired skills to learn.
+Create a software to keep track of progress with desired skills to aid in applying learning and improve planning of future education.
 
 # Use cases
 
@@ -84,8 +84,7 @@ Create a software to keep track of progress with desired skills to learn.
 
     * [Display note in a block format](https://github.com/sarahDH615/CS690-FinalProject/issues/26) (non-functional)
 
-6. Non-functional requirements: ease of access
-   * [Warning when attempting to create a non-unique note for a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/8)
+    * [Warning when attempting to create a non-unique note for a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/8) (non-functional)
 
 
 # Constraints
