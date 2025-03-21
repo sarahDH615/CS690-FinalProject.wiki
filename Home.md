@@ -28,17 +28,64 @@ Create a software to keep track of progress with desired skills to learn.
 
 # Use cases
 
-1.  Keep track of desired skills
-2.  See progress in each skill
-    
-    a) See tasks still left to do
-    
-    b) See what has been done so far
+1.  Track desired skills
 
-3.  Add new skills
-4.  Add milestones and goals for each skill
-5.  Add/delete skills, milestones, and goals
-6.  Add notes related to each skill
+    * Add (save) a skill
+
+    * Edit a skill
+
+    * View a skill
+
+    * Delete a skill
+
+2.  Track overall progress in each skill
+    
+    * See unfinished skills/goals/milestones
+    
+    * See completed skills/goals/milestones
+
+    * Mark a skill/goal/milestone as finished
+
+    * Delete progress
+
+3.  Track goals for each skill
+
+    * Add (save) a goal
+
+    * Associate goals with a skill
+
+    * Edit a goal
+
+    * View a goal
+
+    * Delete a goal
+
+4.  Track milestones for each goal
+
+    * Add (save) a milestone
+
+    * Associate milestone with a goal
+
+    * Edit a milestone
+
+    * View a milestone
+
+    * Delete a milestone
+
+5.  Add notes related to each skill
+
+    * Add (save) a note
+
+    * Associate note with a skill
+
+    * Edit a note
+
+    * View a note
+
+    * Delete a note
+
+    * Display note in a block format
+
 
 
 
