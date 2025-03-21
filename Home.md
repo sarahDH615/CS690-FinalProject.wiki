@@ -74,9 +74,9 @@ Create a software to keep track of progress with desired skills to learn.
 
 5.  Add notes related to each skill
 
-    * Add (save) a note
+    * [Add (save) a note](https://github.com/sarahDH615/CS690-FinalProject/issues/6)
 
-    * Associate note with a skill
+    * [Associate note with a skill/goal/milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/7)
 
     * Edit a note
 
@@ -86,8 +86,8 @@ Create a software to keep track of progress with desired skills to learn.
 
     * Display note in a block format
 
-
-
+6. Non-functional requirements: ease of access
+   * [Warning when attempting to create a non-unique note for a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/8)
 
 
 # Constraints
