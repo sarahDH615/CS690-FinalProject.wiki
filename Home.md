@@ -32,7 +32,7 @@ Create a software to keep track of progress with desired skills to learn.
 
     * [Add (save) a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/1)
 
-    * [Edit a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/9)
+    * [Edit a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/13)
 
     * View a skill
 
