@@ -82,7 +82,7 @@ Create a software to keep track of progress with desired skills to learn.
 
     * [Delete a note](https://github.com/sarahDH615/CS690-FinalProject/issues/22)
 
-    * [Display note in a block format](https://github.com/sarahDH615/CS690-FinalProject/issues/26)
+    * [Display note in a block format](https://github.com/sarahDH615/CS690-FinalProject/issues/26) (non-functional)
 
 6. Non-functional requirements: ease of access
    * [Warning when attempting to create a non-unique note for a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/8)
