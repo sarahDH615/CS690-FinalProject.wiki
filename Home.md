@@ -36,7 +36,7 @@ Create a software to keep track of progress with desired skills to learn.
 
     * [View a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/18)
 
-    * Delete a skill
+    * [Delete a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/23)
 
 2.  Track overall progress in each skill
     
@@ -56,7 +56,7 @@ Create a software to keep track of progress with desired skills to learn.
 
     * [View a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/19)
 
-    * Delete a goal
+    * [Delete a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/24)
 
 4.  Track milestones for each goal
 
@@ -68,7 +68,7 @@ Create a software to keep track of progress with desired skills to learn.
 
     * [View a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/20)
 
-    * Delete a milestone
+    * [Delete a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/25)
 
 5.  Add notes related to each skill
 
@@ -78,11 +78,11 @@ Create a software to keep track of progress with desired skills to learn.
 
     * [Edit a note](https://github.com/sarahDH615/CS690-FinalProject/issues/12)
 
-    * View a note
+    * [View a note](https://github.com/sarahDH615/CS690-FinalProject/issues/21)
 
-    * Delete a note
+    * [Delete a note](https://github.com/sarahDH615/CS690-FinalProject/issues/22)
 
-    * Display note in a block format
+    * [Display note in a block format](https://github.com/sarahDH615/CS690-FinalProject/issues/26)
 
 6. Non-functional requirements: ease of access
    * [Warning when attempting to create a non-unique note for a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/8)
