@@ -32,7 +32,7 @@ Create a software to keep track of progress with desired skills to learn.
 
     * [Add (save) a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/1)
 
-    * Edit a skill
+    * [Edit a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/9)
 
     * View a skill
 
@@ -54,7 +54,7 @@ Create a software to keep track of progress with desired skills to learn.
 
     * [Associate goals with a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/4)
 
-    * Edit a goal
+    * [Edit a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/10)
 
     * View a goal
 
@@ -66,7 +66,7 @@ Create a software to keep track of progress with desired skills to learn.
 
     * [Associate milestone with a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/5)
 
-    * Edit a milestone
+    * [Edit a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/11)
 
     * View a milestone
 
@@ -78,7 +78,7 @@ Create a software to keep track of progress with desired skills to learn.
 
     * [Associate note with a skill/goal/milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/7)
 
-    * Edit a note
+    * [Edit a note](https://github.com/sarahDH615/CS690-FinalProject/issues/12)
 
     * View a note
 
