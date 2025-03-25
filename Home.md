@@ -28,7 +28,7 @@ Create a software to keep track of progress with desired skills to aid in applyi
 
 # Use cases
 
-1.  Track desired skills
+## 1.  Track desired skills
 
     * [Add (save) a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/1)
 
@@ -37,6 +37,8 @@ Create a software to keep track of progress with desired skills to aid in applyi
     * [View a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/18)
 
     * [Delete a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/23)
+    
+    * [View goals summary for a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/26)
 
 2.  Track overall progress in each skill
     
@@ -57,6 +59,8 @@ Create a software to keep track of progress with desired skills to aid in applyi
     * [View a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/19)
 
     * [Delete a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/24)
+
+    * [View milestones summary for a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/27)
 
 4.  Track milestones for each goal
 
