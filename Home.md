@@ -48,47 +48,53 @@ Create a software to keep track of progress with desired skills to aid in applyi
 
 * [Mark a skill/goal/milestone as finished](https://github.com/sarahDH615/CS690-FinalProject/issues/17) (Priority: Low)
 
-3.  Track goals for each skill
+## 3.  Track goals for each skill
 
-    * [Add (save) a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/2) (Priority: High)
+* [Add (save) a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/2) (Priority: High)
 
-    * [Associate goals with a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/4) (Priority: Medium)
+* [Associate goals with a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/4) (Priority: Medium)
 
-    * [Edit a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/10) (Priority: Medium)
+* [Edit a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/10) (Priority: Medium)
 
-    * [View a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/19) (Priority: Medium)
+* [View a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/19) (Priority: Medium)
 
-    * [Delete a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/24) (Priority: Low)
+* [Delete a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/24) (Priority: Low)
 
-    * [View milestones summary for a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/28) (Priority: Low)
+* [View milestones summary for a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/28) (Priority: Low)
 
-4.  Track milestones for each goal
+## 4.  Track milestones for each goal
 
-    * [Add (save) a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/3) (Priority: High)
+* [Add (save) a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/3) (Priority: High)
 
-    * [Associate milestone with a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/5) (Priority: Medium)
+* [Associate milestone with a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/5) (Priority: Medium)
 
-    * [Edit a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/11) (Priority: Medium)
+* [Edit a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/11) (Priority: Medium)
 
-    * [View a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/20) (Priority: Medium)
+* [View a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/20) (Priority: Medium)
 
-    * [Delete a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/25) (Priority: Low)
+* [Delete a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/25) (Priority: Low)
 
-5.  Add notes related to each skill
+## 5.  Add notes related to each skill
 
-    * [Add (save) a note](https://github.com/sarahDH615/CS690-FinalProject/issues/6) (Priority: High)
+* [Add (save) a note](https://github.com/sarahDH615/CS690-FinalProject/issues/6) (Priority: High)
 
-    * [Associate note with a skill/goal/milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/7) (Priority: Medium)
+* [Associate note with a skill/goal/milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/7) (Priority: Medium)
 
-    * [Edit a note](https://github.com/sarahDH615/CS690-FinalProject/issues/12) (Priority: Medium)
+* [Edit a note](https://github.com/sarahDH615/CS690-FinalProject/issues/12) (Priority: Medium)
 
-    * [View a note](https://github.com/sarahDH615/CS690-FinalProject/issues/21) (Priority: Medium)
+* [View a note](https://github.com/sarahDH615/CS690-FinalProject/issues/21) (Priority: Medium)
 
-    * [Delete a note](https://github.com/sarahDH615/CS690-FinalProject/issues/22) (Priority: Low)
+* [Delete a note](https://github.com/sarahDH615/CS690-FinalProject/issues/22) (Priority: Low)
 
-    * [Display note in a block format](https://github.com/sarahDH615/CS690-FinalProject/issues/26) (Priority: Low) (non-functional)
+* [Display note in a block format](https://github.com/sarahDH615/CS690-FinalProject/issues/26) (Priority: Low)
 
-    * [Warning when attempting to create a non-unique note for a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/8) (Priority: Low) (non-functional)
+* [Warning when attempting to create a non-unique note for a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/8) (Priority: Low)
+
+
+# Non-functional requirements
+
+* Data integrity: [Store user input in a persistent, correctly typed format](https://github.com/sarahDH615/CS690-FinalProject/issues/29) (Priority: High)
+* Usability: [Display user's place in application hierarchy](https://github.com/sarahDH615/CS690-FinalProject/issues/30) (Priority: Low)
 
 
 # Constraints
