@@ -56,11 +56,9 @@ Create a software to keep track of progress with desired skills to aid in applyi
 
 * [Edit a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/10) (Priority: Medium)
 
-* [View a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/19) (Priority: Medium)
+* [View a goal and its milestones](https://github.com/sarahDH615/CS690-FinalProject/issues/19) (Priority: Medium)
 
 * [Delete a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/24) (Priority: Low)
-
-* [View milestones summary for a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/28) (Priority: Low)
 
 ## 4.  Track milestones for each goal
 
