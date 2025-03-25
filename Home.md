@@ -38,7 +38,7 @@ Create a software to keep track of progress with desired skills to aid in applyi
 
     * [Delete a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/23)
     
-    * [View goals summary for a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/26)
+    * [View goals summary for a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/27)
 
 2.  Track overall progress in each skill
     
@@ -60,7 +60,7 @@ Create a software to keep track of progress with desired skills to aid in applyi
 
     * [Delete a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/24)
 
-    * [View milestones summary for a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/27)
+    * [View milestones summary for a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/28)
 
 4.  Track milestones for each goal
 
