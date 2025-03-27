@@ -96,9 +96,23 @@ Create a software to keep track of progress with desired skills to aid in applyi
 
 # Non-functional requirements
 
-* Data integrity: [Store user input in a persistent, correctly typed format](https://github.com/sarahDH615/CS690-FinalProject/issues/29) (Priority: High)
+## 1. Data integrity: 
 
-* Usability: [Display user's place in application hierarchy](https://github.com/sarahDH615/CS690-FinalProject/issues/30) (Priority: Low)
+* [Store user input in a persistent, correctly typed format](https://github.com/sarahDH615/CS690-FinalProject/issues/29) (Priority: High)
+
+## 2. Usability: 
+
+* [Display user's place in application hierarchy](https://github.com/sarahDH615/CS690-FinalProject/issues/30) (Priority: Low)
+
+* Commands:
+
+    * ['Help' command](https://github.com/sarahDH615/CS690-FinalProject/issues/37) (Priority: Low)
+
+    * ['Where am I' command](https://github.com/sarahDH615/CS690-FinalProject/issues/40) (Priority: Low)
+
+    * ['Back' command](https://github.com/sarahDH615/CS690-FinalProject/issues/41) (Priority: Low)
+
+    * [Location history](https://github.com/sarahDH615/CS690-FinalProject/issues/39) (Priority: Low)
 
 
 # Constraints
