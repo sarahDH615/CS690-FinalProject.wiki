@@ -36,9 +36,9 @@ Create a software to keep track of progress with desired skills to aid in applyi
 
 * [Add (save) a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/2) (Priority: High)
 
-* [Associate goal with a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/4) (Priority: Medium)
-
 * [Add (save) a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/3) (Priority: High)
+
+* [Associate goal with a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/4) (Priority: Medium)
 
 * [Associate milestone with a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/5) (Priority: Medium)
 
@@ -46,11 +46,11 @@ Create a software to keep track of progress with desired skills to aid in applyi
 
 * [View a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/18) (Priority: Medium)
 
-* [View goals summary for a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/27) (Priority: Low)
-
 * [View a goal and its milestones](https://github.com/sarahDH615/CS690-FinalProject/issues/19) (Priority: Medium)
 
 * [View a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/20) (Priority: Medium)
+
+* [View goals summary for a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/27) (Priority: Low)
 
 ### 1c. Edit skills, goals, and milestones
 
@@ -97,6 +97,7 @@ Create a software to keep track of progress with desired skills to aid in applyi
 # Non-functional requirements
 
 * Data integrity: [Store user input in a persistent, correctly typed format](https://github.com/sarahDH615/CS690-FinalProject/issues/29) (Priority: High)
+
 * Usability: [Display user's place in application hierarchy](https://github.com/sarahDH615/CS690-FinalProject/issues/30) (Priority: Low)
 
 
