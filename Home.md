@@ -36,7 +36,7 @@ Create a software to keep track of progress with desired skills to aid in applyi
 
 * [Add (save) a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/2) (Priority: High)
 
-* [Associate goals with a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/4) (Priority: Medium)
+* [Associate goal with a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/4) (Priority: Medium)
 
 * [Add (save) a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/3) (Priority: High)
 
