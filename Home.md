@@ -28,19 +28,48 @@ Create a software to keep track of progress with desired skills to aid in applyi
 
 # Use cases
 
-## 1.  Track desired skills
+## 1.  Track desired skills, goals, and milestones
+
+### 1a. Add skills, goals, and milestones
 
 * [Add (save) a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/31) (Priority: High)
 
-* [Edit a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/13) (Priority: Medium)
+* [Add (save) a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/2) (Priority: High)
+
+* [Associate goals with a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/4) (Priority: Medium)
+
+* [Add (save) a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/3) (Priority: High)
+
+* [Associate milestone with a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/5) (Priority: Medium)
+
+### 1b. View skills, goals, and milestones
 
 * [View a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/18) (Priority: Medium)
 
-* [Delete a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/23) (Priority: Low)
-    
 * [View goals summary for a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/27) (Priority: Low)
 
-## 2.  Track overall progress in each skill
+* [View a goal and its milestones](https://github.com/sarahDH615/CS690-FinalProject/issues/19) (Priority: Medium)
+
+* [View a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/20) (Priority: Medium)
+
+### 1c. Edit skills, goals, and milestones
+
+* [Edit a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/13) (Priority: Medium)
+
+* [Edit a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/10) (Priority: Medium)
+
+* [Edit a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/11) (Priority: Medium)
+
+### 1d. Delete skills, goals, and milestones
+
+* [Delete a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/23) (Priority: Low)
+
+* [Delete a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/24) (Priority: Low)
+
+* [Delete a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/25) (Priority: Low)
+
+
+## 2.  Track overall progress in skills, goals, and milestones
     
 * [See unfinished or finished skills/goals/milestones](https://github.com/sarahDH615/CS690-FinalProject/issues/16) (Priority: Low)
     
@@ -48,31 +77,7 @@ Create a software to keep track of progress with desired skills to aid in applyi
 
 * [Mark a skill/goal/milestone as finished](https://github.com/sarahDH615/CS690-FinalProject/issues/17) (Priority: Low)
 
-## 3.  Track goals for each skill
-
-* [Add (save) a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/2) (Priority: High)
-
-* [Associate goals with a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/4) (Priority: Medium)
-
-* [Edit a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/10) (Priority: Medium)
-
-* [View a goal and its milestones](https://github.com/sarahDH615/CS690-FinalProject/issues/19) (Priority: Medium)
-
-* [Delete a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/24) (Priority: Low)
-
-## 4.  Track milestones for each goal
-
-* [Add (save) a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/3) (Priority: High)
-
-* [Associate milestone with a goal](https://github.com/sarahDH615/CS690-FinalProject/issues/5) (Priority: Medium)
-
-* [Edit a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/11) (Priority: Medium)
-
-* [View a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/20) (Priority: Medium)
-
-* [Delete a milestone](https://github.com/sarahDH615/CS690-FinalProject/issues/25) (Priority: Low)
-
-## 5.  Add notes related to each skill
+## 3.  Add notes related to each skill
 
 * [Add (save) a note](https://github.com/sarahDH615/CS690-FinalProject/issues/6) (Priority: High)
 
