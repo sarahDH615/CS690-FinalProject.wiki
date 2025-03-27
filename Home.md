@@ -30,7 +30,7 @@ Create a software to keep track of progress with desired skills to aid in applyi
 
 ## 1.  Track desired skills
 
-* [Add (save) a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/1) (Priority: High)
+* [Add (save) a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/31) (Priority: High)
 
 * [Edit a skill](https://github.com/sarahDH615/CS690-FinalProject/issues/13) (Priority: Medium)
 
