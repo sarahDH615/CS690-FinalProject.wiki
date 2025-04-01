@@ -1,0 +1,1 @@
+![Activity diagram](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/activity-diagram.png)
