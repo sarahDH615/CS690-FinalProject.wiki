@@ -1,0 +1,1 @@
+![Domain model as a class diagram](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/domain-model.png)
