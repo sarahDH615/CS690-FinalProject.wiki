@@ -8,7 +8,7 @@
 
 ### Run the application
 
-* Make sure .NET Runtime is installed
+* Make sure [.NET](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) is installed
 
 * Navigate inside the directory you unzipped
 
