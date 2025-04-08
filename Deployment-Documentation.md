@@ -54,6 +54,12 @@ In order to create a new release, follow these steps:
 
     `dotnet publish`
 
+* Navigate to the Release\net8.0 directory
+
+    `cd LearningTrackerProject/LearningTracker/bin/Release/net8.0/`
+
+* Move the database files (Skills.txt, Goals.txt, Milestones.txt) into this directory if desired
+
 * Zip the project file
 
     `zip -r LearningTrackerProject.zip *`
