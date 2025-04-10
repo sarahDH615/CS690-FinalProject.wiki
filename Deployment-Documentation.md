@@ -18,7 +18,7 @@
 
 * If you see all the tests passing, your setup is correct
 
-### Running the project
+### Running the project in the cloned repo
 
 * Go into the solution directory within the repo
 
@@ -31,6 +31,10 @@ cd LearningTrackerProject
 cd LearningTracker
 dotnet run
 ```
+
+### Running the project as an executable
+
+Refer to the [Download the executable](https://github.com/sarahDH615/CS690-FinalProject/wiki/User-documentation#download-the-executable) and [Run the application](https://github.com/sarahDH615/CS690-FinalProject/wiki/User-documentation#run-the-application) on the [User documentation](https://github.com/sarahDH615/CS690-FinalProject/wiki/User-documentation) wiki page.
 
 ### Development
 
