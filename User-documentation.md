@@ -124,8 +124,6 @@ BACK will bring you back to the start menu.
 
 EXIT will exit the script.
 
-__Add Learning__
-
 There are three levels of learning available in the project, going from largest to smallest: Skill, Goal, and Milestone.
 
 ![Start menu](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/add-learning-options.png)
@@ -142,6 +140,36 @@ If you selected a Goal or Milestone, you will then have to connect those learnin
 
 ![Start menu](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/relate-a-skill.png)
 
-Once you've created a new learning, you can either add additional ones, or you can go back, or exit the script.
+__View__
+
+Once you have done the above-mentioned learning selection, you will be shown the name, description, status, and, if applicable, parent ID of the learning. You will then be prompted to choose whether you want to continue viewing learnings.
+
+![View learning](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/view-learning.png)
+
+__Add__
+
+Once you've created a new learning by going through the learning selection, you can either add additional ones, or you can go back, or exit the script.
 
 ![Start menu](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/post-learning-options.png)
+
+__Edit__
+
+You will be guided through the learning selection, choosing the learning type and any ancestor learnings necessary to situate your learning.
+
+You will then be prompted to choose which field you want to edit.
+
+![Edit learning fields](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/edit-learning-fields.png)
+
+You'll be given the option, like with editing notes, to either overwrite (get rid of existing text) or add (add text on to the end) the existing text. You'll be shown the existing text for reference, and will be able to add new text. You will see what the field was updated to, and then given the option to make more edits.
+
+![Edit learning dialogue](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/edit-learning-dialogue.png)
+
+__Delete__
+
+Once you have selected Delete, you must navigate the learning ancestry to find the name of your learning.
+
+![Choose learning for delete](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/choose-learning-for-delete.png)
+
+You'll be given a chance to reconsider deleting, but after you click 'Yes', the learning will be gone!
+
+![Reconsider delete](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/reconsider-delete.png)
