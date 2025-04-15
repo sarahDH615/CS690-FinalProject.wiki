@@ -1,4 +1,4 @@
-### Download the executable
+## Download the executable
 
 * Go to the [release page](https://github.com/sarahDH615/CS690-FinalProject/releases) and download the latest one
 
@@ -6,7 +6,7 @@
 
 * Unzip it locally in the location of your choice
 
-### Run the application
+## Run the application
 
 * Make sure [.NET](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) is installed
 
@@ -16,9 +16,9 @@
 
     `dotnet LearningTracker.dll`
 
-### Usage
+## Usage
 
-#### Start Menu
+### Start Menu
 
 The start menu will show four options: Progress, Notes, Manage Learning, and EXIT. 
 
@@ -26,13 +26,11 @@ The start menu will show four options: Progress, Notes, Manage Learning, and EXI
 
 The EXIT option will exit the script.
 
-#### Progress
+### Progress
 
 ![Choose progress](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/choose-progress-summary.png)
 
-Only the Progress Summary option is implemented at the moment. If choosing one of the other options besides Progress Summary, BACK, or EXIT, the script will exit after printing the following message:
-
-    `Accessing un-implemented method occurred. Exiting script.`
+__Progress Summary__
 
 You will be prompted to choose View All, View Completed, or View To-Do. 
 
@@ -44,9 +42,35 @@ Once the summaries are displayed, you'll be asked if you want to view more summa
 
 ![Sample summary](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/sample-summary.png)
 
-#### Notes
+__Update Progress__
 
-Like with Progress Summary, only one option, Add, is implemented at the moment, and the console message about an un-implemented method will print if choosing one of the other options besides Add, BACK, or EXIT.
+You'll be prompted to choose the learning you wish to update, first choosing its type, then its name.
+
+![Learning types for Progress](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/progress-choose-learning-type.png)
+
+![Learning names](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/progress-choose-name.png)
+
+You'll be able to choose whether to complete the learning or return it to To-Do
+
+![Choose progress status](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/progress-choose-status.png)
+
+Once you do so, you'll be returned to the Update Progress menu, where you can choose to update more statuses.
+
+### Notes
+
+__View__
+
+You'll be prompted to choose the type of learning the note is associated with.
+
+Once you've chosen the learning type, you'll see displayed any related notes.
+
+![Sample note display](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/view-note.png)
+
+Once the note is displayed, you'll can either Add More, go BACK, or EXIT. 
+
+![End menu](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/end-menu.png)
+
+__Add__
 
 When you select Add, you'll be prompted to enter a note name, description, and body. 
 
@@ -58,15 +82,41 @@ If you choose a learning type besides a Skill, you'll be prompted to first enter
 
 ![Sample non-skill connected learning](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/sample-non-skill-conn-learning.png)
 
-Once you've entered the connected learning information, you'll can either Add More, go BACK, or EXIT. 
+__Edit__
 
-#### Manage Learning
+Once you select the edit option, you'll see a listing of all existing notes, with their related learnings displayed in brackets.
+
+![Available notes](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/available-notes.png)
+
+You can then select which field on the note you'd like to edit.
+
+![Available note fields](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/available-note-fields.png)
+
+You have two editing options: Overwrite (completely discard the existing field and re-make it) or Add (add on to existing field content).
+
+![Edit note options](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/edit-note-options.png)
+
+In either case, you'll be shown the existing field content, and be given the option to fill in the field.
+
+![Overwrite note](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/overwrite-note-field.png)
+
+You'll then be shown the new field's content, and be given the option to do more editing.
+
+![Edit more notes](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/edit-more-notes.png)
+
+__Delete__
+
+You'll be shown the by-now-familiar choose related learning menu. Once you've chosen the related learning, you'll be shown the related notes.
+
+![Notes to delete](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/notes-to-delete.png)
+
+Once you click on a note name, it will be deleted!
+
+### Manage Learning
 
 Selecting Manage Learning will bring up another menu, with the options: View, Add, Edit, Delete, BACK, and EXIT.
 
 ![Start menu](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/manage-learning-options.png)
-
-Like with Notes, only Add, is implemented at present and the console message about an un-implemented method will print if choosing one of the other options besides Add, BACK, or EXIT.
 
 ![Add more notes](https://github.com/sarahDH615/CS690-FinalProject/blob/main/images/options-add-more-notes.png)
 
@@ -74,7 +124,7 @@ BACK will bring you back to the start menu.
 
 EXIT will exit the script.
 
-#### Add Learning
+__Add Learning__
 
 There are three levels of learning available in the project, going from largest to smallest: Skill, Goal, and Milestone.
 
