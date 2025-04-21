@@ -34,7 +34,7 @@ dotnet run
 
 ### Running the project as an executable
 
-Refer to the [Download the executable](https://github.com/sarahDH615/CS690-FinalProject/wiki/User-documentation#download-the-executable) and [Run the application](https://github.com/sarahDH615/CS690-FinalProject/wiki/User-documentation#run-the-application) on the [User documentation](https://github.com/sarahDH615/CS690-FinalProject/wiki/User-documentation) wiki page.
+Refer to the [Download the executable](https://github.com/sarahDH615/CS690-FinalProject/wiki/Deployment-Documentation#download-the-executable) and [Run the application](https://github.com/sarahDH615/CS690-FinalProject/wiki/Deployment-Documentation#run-the-application) on the [User documentation](https://github.com/sarahDH615/CS690-FinalProject/wiki/Deployment-Documentation) wiki page.
 
 ### Development
 
