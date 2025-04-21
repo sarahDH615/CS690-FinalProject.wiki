@@ -12,7 +12,7 @@ As stated on the [Tools Needed](https://github.com/sarahDH615/CS690-FinalProject
 
 ## Run the application
 
-* Make sure [.NET](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) is installed
+* Remember that [.NET](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) must be installed
 
 * Navigate inside the directory you unzipped
 
